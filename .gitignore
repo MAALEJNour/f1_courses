@@ -1,0 +1,12 @@
+load_data/car_data_2025.csv
+load_data/car_data.csv
+load_data/car_features.csv
+load_data/car_features_2025.csv
+load_data/qualifying.csv
+load_data/qualifying_2025.csv
+load_data/drivers.csv
+load_data/weather.csv
+load_data/weather_2025.csv
+load_data/sessions_2025.csv
+load_data/sessions.csv
+
